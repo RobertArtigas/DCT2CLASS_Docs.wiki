@@ -24,7 +24,7 @@
 The only true metric of success in software engineering is customer satisfaction using scientific principles 
 so it becomes repeatable.
 
-<!-- [Code](https://github.com/RobertArtigas/DCT2CLASS) --> 
-[Wiki](https://github.com/RobertArtigas/DCT2CLASS/wiki) 
+<!-- [Code](https://github.com/RobertArtigas/DCT2CLASS_Docs) --> 
+[Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
