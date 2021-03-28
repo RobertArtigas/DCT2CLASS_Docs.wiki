@@ -18,7 +18,7 @@
   * Customer want it? The Fastest possible way
   * We think it is ready? Open problem
 * Where
-  * To apply theory of engineering and best practices? When there is a significant ROI measured in numbers (removal of lines of code)
+  * To apply theory of engineering and best practices? When there is a significant ROI measured in numbers
   * Not to apply theory of engineering and best practices? Failing that previous point
 
 The only true metric of success in software engineering is customer satisfaction using scientific principles 
