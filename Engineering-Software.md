@@ -1,26 +1,25 @@
 # The most important aspects of engineering software
 
-* Why
+* **Why**
   * Customer needs it? That is how they earn money - so deliver faster
   * We build it? Because that is how we earn money - so deliver faster
-* How
+* **How**
   * Use program generators - Clarion and programming language additional tools
   * Build programs by hand - programming language additional tools
-* What
+* **What**
   * We do? Build software for business
   * We want? Customer Satisfaction
-* Who
-  * Wants software? Customer and Business
-  * Builds Software ? Developers like us
-* When
-  * Customer want it? The fastest possible way
-  * We think it is ready? When the problem is solved
-* Where
+* **Who**
+  * Wants the software? Customer and Business
+  * Builds the Software ? Developers like us
+* **When**
+  * Customer want the software? The fastest possible way
+  * We think the software is ready? When the problem is solved
+* **Where**
   * To apply theory of engineering and best practices? When there is a significant ROI measured in numbers
   * Not to apply theory of engineering and best practices? Failing that previous point
 
-### The only true metric of success in software engineering is customer satisfaction using scientific principles
-so it becomes repeatable.
+### The only true metric of success in software engineering is customer satisfaction using scientific principles, so it becomes repeatable.
 
 <!-- [Code](https://github.com/RobertArtigas/DCT2CLASS_Docs) --> 
 [Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
