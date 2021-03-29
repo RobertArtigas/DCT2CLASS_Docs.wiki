@@ -2,7 +2,7 @@
 
 * **Why**
   * Does the customer need it? That is how they earn money - so deliver faster
-  * Do we build it? Because that is how we earn money - so deliver faster
+  * Do we build software? Because that is how we earn money - so deliver faster
 * **How**
   * We use program generators - Clarion and programming language additional tools
   * We build programs by hand - programming language additional tools
