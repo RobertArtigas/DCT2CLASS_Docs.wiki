@@ -13,11 +13,11 @@
   * Wants the software? Customer and Business
   * Builds the Software ? Developers like us
 * **When**
-  * Customer want the software? The fastest possible way
-  * We think the software is ready? When the problem is solved
+  * Does the customer want the software? The fastest possible way
+  * Do we think the software is ready? When the problem is solved
 * **Where**
   * To apply theory of engineering and best practices? When there is a significant ROI measured in numbers
-  * Not to apply theory of engineering and best practices? Failing that previous point
+  * Not to apply theory of engineering and best practices? When failing on that previous point
 
 ### The only true metric of success in software engineering is customer satisfaction using scientific principles, so it becomes repeatable.
 
