@@ -1,11 +1,11 @@
 # The most important aspects of engineering software
 
 * **Why**
-  * Customer needs it? That is how they earn money - so deliver faster
-  * We build it? Because that is how we earn money - so deliver faster
+  * Does the customer need it? That is how they earn money - so deliver faster
+  * Do we build it? Because that is how we earn money - so deliver faster
 * **How**
-  * Use program generators - Clarion and programming language additional tools
-  * Build programs by hand - programming language additional tools
+  * We use program generators - Clarion and programming language additional tools
+  * We build programs by hand - programming language additional tools
 * **What**
   * We do? Build software for business
   * We want? Customer Satisfaction
