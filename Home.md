@@ -4,7 +4,7 @@ The DCT2CLASS templates takes a dictionary definition and generates a base class
 
 
 <!-- [A](https://github.com/RobertArtigas/DCT2CLASS_Docs/blob/main/Images/DCT2CLASS_01.PNG) -->
-![A](https://github.com/RobertArtigas/DCT2CLASS_Docs//Images/DCT2CLASS_01.PNG)
+![A](https://github.com/RobertArtigas/DCT2CLASS_Docs/Images/DCT2CLASS_01.PNG)
 
 
 [Code](https://github.com/RobertArtigas/DCT2CLASS_Docs)
