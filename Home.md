@@ -6,11 +6,29 @@ The **DCT2CLASS** templates takes a dictionary definition and generates a base c
 ## Options
 ![A](https://github.com/RobertArtigas/DCT2CLASS_Docs/blob/main/Images/DCT2CLASS_01.PNG)
 
+[Code](https://github.com/RobertArtigas/DCT2CLASS_Docs)
+[Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+
 ## License and Copyright
 ![A](https://github.com/RobertArtigas/DCT2CLASS_Docs/blob/main/Images/DCT2CLASS_02.PNG)
 
+[Code](https://github.com/RobertArtigas/DCT2CLASS_Docs)
+[Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+
 ## Selection
 ![A](https://github.com/RobertArtigas/DCT2CLASS_Docs/blob/main/Images/DCT2CLASS_03.PNG)
+
+[Code](https://github.com/RobertArtigas/DCT2CLASS_Docs)
+[Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
 
 ## Narrative
 ![A](https://github.com/RobertArtigas/DCT2CLASS_Docs/blob/main/Images/DCT2CLASS_04.PNG)
@@ -19,3 +37,4 @@ The **DCT2CLASS** templates takes a dictionary definition and generates a base c
 [Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
