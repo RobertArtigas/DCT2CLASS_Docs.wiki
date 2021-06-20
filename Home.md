@@ -34,8 +34,6 @@ The **DCT2CLASS** templates takes a dictionary definition and generates a base c
 ![A](https://github.com/RobertArtigas/DCT2CLASS_Docs/blob/main/Images/DCT2CLASS_04.PNG)
 
 ##
-### TRULY HUMAN NOTICE:  Getting this email out of normal working hours? We work at a digitally-enabled relentless pace, which can disrupt our ability to sleep enough, eat right, exercise, and spend time with the people that matter most. I am sending you this email at a time that works for me. I only expect you to respond to it when convenient to you.
-
 [Code](https://github.com/RobertArtigas/DCT2CLASS_Docs)
 [Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
 [Main](https://github.com/RobertArtigas) 
