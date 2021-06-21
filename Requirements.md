@@ -2,7 +2,7 @@
 
 ### Clean Dictionary
 
-A clean dictionary is one that meets close to the same requirements as in the DCT2SQL[TODO](https://github.com/RobertArtigas/DCT2SQL/wiki/To-Do-List) templates as if you were going to an SQL back end.
+A clean dictionary is one that meets close to the same requirements as in the DCT2SQL [TODO](https://github.com/RobertArtigas/DCT2SQL/wiki/To-Do-List) templates as if you were going to an SQL back end.
 
 
 
