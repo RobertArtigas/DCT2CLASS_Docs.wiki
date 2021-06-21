@@ -2,14 +2,14 @@
 
 ### Clean up the Dictionary
 
-A clean dictionary is one that meets close to the same requirements as in the DCT2SQL [ISAM->SQL To-Do List](https://github.com/RobertArtigas/DCT2SQL/wiki/To-Do-List) templates as if you were going to **Make a dictionary SQL ready**.
+A clean dictionary is one that meets close to the same requirements as in the DCT2SQL [ISAM->SQL to-do list](https://github.com/RobertArtigas/DCT2SQL/wiki/To-Do-List). Do as if you were going to **Make a dictionary SQL ready**.
 
-* **Make dictionary SQL ready**
-  * Naming conventions
-  * Check dictionary for errors
-  * Correct and cleanup dictionaries
-  * Adjust for reserved words
- 
+* Naming conventions
+* Check dictionary for errors
+* Correct and cleanup dictionaries
+* Adjust for reserved words
+
+Check the link for the requirements of a clean dictionary. Even if you are not doing a conversion, the dictionary should be good enough to generate all the structures and all the descriptions. The closer your dictionary is to the requirements, the fewer changes you will have to make in your classes and your descriptions.
 
 ##
 
