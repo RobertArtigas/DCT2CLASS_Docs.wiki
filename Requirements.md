@@ -9,7 +9,7 @@ A clean dictionary is one that meets close to the same requirements as in the DC
 * Correct and cleanup dictionaries
 * Adjust for reserved words
 
-Check the link for the requirements of a clean dictionary. Even if you are not doing a conversion, the dictionary should be good enough to generate all the structures and all the descriptions. The closer your dictionary is to the requirements, the fewer changes you will have to make in your classes and your descriptions.
+Check the link above for the requirements of a clean dictionary. Even if you are **not** doing a conversion, the dictionary should be good enough to generate all the structures and all the descriptions. The closer your dictionary is to the requirements, the fewer changes you will have to make in your classes and your descriptions.
 
 ##
 
