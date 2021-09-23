@@ -1,6 +1,8 @@
 <!-- # The Dictionary to Class Generator (DCT2CLASS) -->
 
-The **DCT2CLASS** templates takes a dictionary table structure definition and generates a base class (form), a list class (browse), and the templates to apply these classes to a local procedure. It builds the basic infrastructure that can be further customized.<BR/><BR/> **It is a code generator.**<BR/><BR/> After the generation is done, all you have is just source code. 
+The **DCT2CLASS** templates takes a dictionary table structure definition and generates a base class (form), a list class (browse), and the templates to apply these classes to a local procedure. It builds the basic infrastructure that can be further customized.<BR/><BR/> 
+**This template utility is a code generator.**
+<BR/><BR/> After the generation is done, all you have is just source code. 
 
 
 ## Options
