@@ -3,6 +3,7 @@
   * Classes, Frame, Browse, Form, Source.
 * Others
   * [same]
+  * Application patterns (industries), architecture patterns, design patterns, code patterns (AI)
 
 ## 2) Collect Metadata
 * Clarion language
