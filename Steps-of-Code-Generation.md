@@ -1,12 +1,22 @@
 ## 1) Design Architecture
+### Clarion
+* Classes, Frame, Browse, Form, Source.
 
 ## 2) Collect Metadata
+### Clarion
+* Dictionary, templates
 
 ## 3) Built and Run Templates
+### Clarion
+* Template family, Template runtime, language embeditor map order
 
 ## 4) Handcraft Code
+### Clarion
+* Classes (parent) embeds, named program location embeds
 
 ## 5) Test and Integrate
+### Clarion
+* Dictionary, classes, templates, embeds
 
 ##
 ###
