@@ -6,7 +6,7 @@
 
 ## 2) Collect Metadata
 * Clarion language
-  * Dictionary, template families
+  * Dictionary, template families (Clarion, ABC)
 * Others
   * [same] 
   * multiple dictionaries, dictionary connections
