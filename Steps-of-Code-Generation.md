@@ -11,7 +11,7 @@ So here are some thoughts about Clarion and how it compares to the current code 
   * Classes, Frame, Browse, Form, Source.
 * Others
   * [same]
-  * Application patterns (industries), architecture patterns (structure), design patterns, AI code patterns
+  * Application patterns (industries), architecture patterns (structure), design patterns, code patterns
 
 ## 2) Collect Metadata
 * Clarion language
