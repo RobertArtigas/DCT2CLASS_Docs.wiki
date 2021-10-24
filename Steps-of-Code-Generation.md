@@ -12,7 +12,7 @@
   * [same] 
   * multiple dictionaries, dictionary connections
 
-## 3) Built and Run Templates
+## 3) Build and Run Templates
 * Clarion Language
   * Template structure and runtime, language template family, language embeditor map order
 * Others
