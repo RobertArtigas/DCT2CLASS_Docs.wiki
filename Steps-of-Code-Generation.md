@@ -1,9 +1,13 @@
+The Clarion language seems to be the longest lasting round trip code generation platform that currently exists. And while there were some attempts to create drawing code generators and other similar items in the past (1975+), the market did not support the attempts. Might have been too early in computer history for the idea of code generation to flourish.
+
+We are now (2021) dealing with satisfying demand for software that is ever-increasing. Code generation, artificial intelligence, and other techniques used to increase code delivery per unit of time are being seriously looked at to improve code productivity. The words to code successes recently achieved by [AI CODE](https://sourceai.dev/( shows that we seem to be moving in that direction
+
 ## 1) Design Architecture
 * Clarion language
   * Classes, Frame, Browse, Form, Source.
 * Others
   * [same]
-  * Application patterns (industries), architecture patterns (structure), design patterns, code patterns (AI)
+  * Application patterns (industries), architecture patterns (structure), design patterns, AI code patterns
 
 ## 2) Collect Metadata
 * Clarion language
