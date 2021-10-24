@@ -2,7 +2,7 @@ The Clarion language seems to be the longest lasting round trip code generation 
 
 We are now (in 2021+) dealing with satisfying demand for software that is ever-increasing. Code generation, artificial intelligence, and other techniques used to increase code delivery per unit of time are being seriously looked at to improve application creation productivity. The _words to code_ successes recently achieved by [SourceAI](https://sourceai.dev/) shows that we seem to be moving in that direction. 
 
-Somewhere along the timeline, we will be dealing with: <br/>
+Somewhere along the timeline, we might be dealing with: <br/>
 **AI** [code](https://sourceai.dev/)-> **AI** Design -> **AI** Architecture -> **AI** Application -> **AI** Environment -> **AI** Specifications -> **AI** Business <br/>
 all defined by simple user requirements. 
 
