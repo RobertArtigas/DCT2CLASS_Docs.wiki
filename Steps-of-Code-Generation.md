@@ -1,14 +1,14 @@
 ## 1) Design Architecture
-### Clarion
-* Classes, Frame, Browse, Form, Source.
+* Clarion
+  * Classes, Frame, Browse, Form, Source.
 
 ## 2) Collect Metadata
-### Clarion
-* Dictionary, templates
+* Clarion
+  * Dictionary, templates
 
 ## 3) Built and Run Templates
-### Clarion
-* Template family, Template runtime, language embeditor map order
+* Clarion
+  * Template family, Template runtime, language embeditor map order
 
 ## 4) Handcraft Code
 ### Clarion
