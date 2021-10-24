@@ -1,6 +1,6 @@
 The Clarion language seems to be the longest lasting round trip code generation platform that currently exists. And while there were some attempts to create drawing code generators and other similar items in the past (1980+), the market did not support the attempts. Might have been too early in computer history for the idea of code generation to flourish.
 
-We are now (in 2021+) dealing with satisfying demand for software that is ever-increasing. Code generation, artificial intelligence, and other techniques used to increase code delivery per unit of time are being seriously looked at to improve application creation productivity. The words to code successes recently achieved by [SourceAI](https://sourceai.dev/) shows that we seem to be moving in that direction. 
+We are now (in 2021+) dealing with satisfying demand for software that is ever-increasing. Code generation, artificial intelligence, and other techniques used to increase code delivery per unit of time are being seriously looked at to improve application creation productivity. The _words to code_ successes recently achieved by [SourceAI](https://sourceai.dev/) shows that we seem to be moving in that direction. 
 
 Somewhere along the timeline, we will be doing: **AI** [code](https://sourceai.dev/)-> **AI** Design -> **AI** Architecture -> **AI** Application -> **AI** specifications -> **AI** business user requirements. 
 
