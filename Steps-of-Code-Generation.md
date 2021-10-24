@@ -11,12 +11,12 @@
   * Template family, Template runtime, language embeditor map order
 
 ## 4) Handcraft Code
-### Clarion
-* Classes (parent) embeds, named program location embeds
+* Clarion
+  * Classes (parent) embeds, named program location embeds
 
 ## 5) Test and Integrate
-### Clarion
-* Dictionary, classes, templates, embeds
+* Clarion
+  * Dictionary, classes, templates, embeds
 
 ##
 ###
