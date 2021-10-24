@@ -8,4 +8,3 @@
 
 ## 5) Test and Integrate
 
-## 6) Repeat. Go back to 1).
