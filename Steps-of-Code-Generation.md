@@ -6,7 +6,7 @@ Somewhere along the timeline, we might be dealing with: <br/>
 **AI** [Code](https://sourceai.dev/)-> **AI** [Design](https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented-dp-0201633612/dp/0201633612/ref=mt_other?_encoding=UTF8&me=&qid=) -> **AI** [Architecture](https://www.amazon.com/Solutions-Architects-Handbook-Kick-start-architecture/dp/1838645640/ref=sr_1_7_sspa?dchild=1&keywords=computer+system+architecture&qid=1635114582&sr=8-7-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFCUlZHU1o1WUFIQVAmZW5jcnlwdGVkSWQ9QTA4Njc5MjAyTUdXVktISVE1UDdJJmVuY3J5cHRlZEFkSWQ9QTA4NTg1NjgxQ0o1NEYwOUxVWkE5JndpZGdldE5hbWU9c3BfbXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) -> **AI** Application -> **AI** Environment -> **AI** Specifications -> **AI** Business <br/>
 all defined by simple user requirements. 
 
-So here are some thoughts about Clarion and how it compares to the current code generation books and techniques that are beginning to appear in the marketplace. This also points to how to replicate the Clarion environment to other languages.
+So here are some thoughts about Clarion and how it compares to the current code generation books and techniques that are beginning to appear in the marketplace. This also points to how to replicate the Clarion code generation environment to other languages.
 
 ## 1) Design Architecture
 * Clarion language
