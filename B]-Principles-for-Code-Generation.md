@@ -14,7 +14,7 @@ These principles should be non-negotiable for code generation.
 ##
 ###
 
-**Everything we think is real is an illusion.** There is no such thing as time or space, energy or matter. There is no universe and there is no you. That’s what nonduality means. This isn’t high philosophy, it’s the end of philosophy. You can’t prove anything because there is no such thing as objective knowledge. That’s an actual fact, the kind that science can’t afford to acknowledge, but you can.<br/>
+**Only truth is eternal,** and only awareness is true. Only consciousness exists and that thou art, if there really is a thou, as to which I have no opinion. <BR/>
 _-Jedvaita: The Way the World Unfolds (2022)_
 
 ##
