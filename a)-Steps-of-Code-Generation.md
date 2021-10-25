@@ -9,6 +9,7 @@ all defined by simple user requirements.
 So here are some thoughts about Clarion and how it compares to the current code generation books and techniques that are beginning to appear in the marketplace. 
 
 This also points to how to replicate the Clarion code generation environment to other languages.
+##
 
 ## 1) Design Architecture
 * Clarion language
