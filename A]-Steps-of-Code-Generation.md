@@ -11,8 +11,6 @@ So here are some thoughts about Clarion and how it compares to the current code 
 These resources also point to how to replicate the Clarion code generation environment to other languages.
 <BR/>
 
-The following five steps come from the book Code Generation in Microsoft .NET by Kathleen Dollard, ISBN 1-59059-137-2 published by [Apress](www.apress.com). 
-
 ##
 
 ## 1) Design Architecture
