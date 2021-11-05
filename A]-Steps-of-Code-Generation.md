@@ -23,8 +23,10 @@ These resources also point to how to replicate the Clarion code generation envir
 ## 2) Collect Metadata
 * Clarion language
   * Dictionary, template families (Clarion, ABC)
+  * Import dictionary from SQL backend
 * Others
   * [same] 
+  * Import metadata for SQL backend (Catalog: ANSI 92-standard)
   * multiple dictionaries, dictionary connections
 
 ## 3) Build and Run Templates
