@@ -27,7 +27,7 @@ These resources also point to how to replicate the Clarion code generation envir
   * Import dictionary from SQL backend
 * Others
   * [same] 
-  * Import metadata for SQL backend (Catalog: ANSI 92-standard)
+  * Import dictionary for SQL backend (Catalog: ANSI 92-standard metadata)
   * multiple dictionaries, dictionary connections
 
 ## 3) Build and Run Templates
