@@ -1,8 +1,8 @@
 <!-- # Requirements -->
 
-### Clean up the Dictionary
+### Clean the Dictionary (Metadata)
 
-A clean dictionary is one that meets close to the same requirements as in the DCT2SQL [ISAM->SQL to-do list](https://github.com/RobertArtigas/DCT2SQL/wiki/To-Do-List). Do as if you were going to **Make a dictionary SQL ready**.
+A clean dictionary is one that meets close to the same requirements as in the DCT2SQL [ISAM->SQL to-do list](https://github.com/RobertArtigas/DCT2SQL/wiki/To-Do-List). Do as if you were going to **make a dictionary SQL ready**.
 
 * Naming conventions
 * Check dictionary for errors
