@@ -6,7 +6,7 @@ Somewhere along the timeline, we might be dealing with: <br/>
 **AI** [Code](https://sourceai.dev/),[Code](https://copilot.github.com/)-> **AI** [Design](https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented-dp-0201633612/dp/0201633612/ref=mt_other?_encoding=UTF8&me=&qid=),[Design](https://github.com/VanHakobyan/DesignPatterns) -> **AI** [Architecture](https://www.amazon.com/Solutions-Architects-Handbook-Kick-start-architecture/dp/1838645640/ref=sr_1_7_sspa?dchild=1&keywords=computer+system+architecture&qid=1635114582&sr=8-7-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFCUlZHU1o1WUFIQVAmZW5jcnlwdGVkSWQ9QTA4Njc5MjAyTUdXVktISVE1UDdJJmVuY3J5cHRlZEFkSWQ9QTA4NTg1NjgxQ0o1NEYwOUxVWkE5JndpZGdldE5hbWU9c3BfbXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) -><BR/>**AI** Application -> **AI** Environment -> **AI** [Specifications](http://www.wiscorp.com/metabase_demo.html) -><BR/>**AI** [Business](https://www.census.gov/naics/) <br/>
 all defined by simple user requirements. 
 
-So here are some thoughts about Clarion and how it compares to the current code generation books and techniques that are beginning to appear in the marketplace. 
+So here are some thoughts about Clarion and how it compares to the current code generation books and techniques that are beginning to appear in the marketplace (10/01/2021). 
 
 These resources also point to how to replicate the Clarion code generation environment to other languages.
 <BR/>
