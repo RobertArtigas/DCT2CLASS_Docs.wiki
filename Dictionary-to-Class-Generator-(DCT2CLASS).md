@@ -38,7 +38,7 @@ The **DCT2CLASS** templates takes a dictionary table structure definition and ge
 ##
 ###
 
-**Guilty until proven innocent** -- false until proven true -- is the basic operating principle of the truth-seeker in the dreamstate. Nothing and no one gets a free pass. This is also the first rule of challenging assumptions, which can be more malicious because they’ve already gotten past your defenses and infected your system. Rule one, don’t let any more bullshit in. Rule two, get all the old bullshit out.<BR/>
+**Guilty until proven innocent** -- false until proven true -- is the basic operating principle of the truth-seeker in the dreamstate. Nothing and no one gets a free pass. This is also the first rule of challenging assumptions, which can be more malicious because they’ve already gotten past your defenses and infected your system. **Rule one,** don’t let any more bullshit in. **Rule two,** get all the old bullshit out.<BR/>
 _- Jedvaita: The Way the World Unfolds_
 
 <!-- ##
