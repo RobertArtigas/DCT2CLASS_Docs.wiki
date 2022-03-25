@@ -3,7 +3,7 @@ The Clarion language seems to be the longest lasting round trip code generation 
 We are now (in 2021+) dealing with satisfying demand for software that is ever-increasing. Code generation, artificial intelligence, and other techniques used to increase code delivery per unit of time are being seriously looked at to improve application creation productivity. The _words to code_ successes recently achieved by [SourceAI](https://sourceai.dev/) shows that we seem to be moving in that direction. 
 
 Somewhere along the timeline, we might be dealing with with generation on: <br/>
-**AI** [sourceai](https://sourceai.dev/), [copilot](https://copilot.github.com/), 
+**AI CODE** [sourceai](https://sourceai.dev/), [copilot](https://copilot.github.com/), 
 [deepmind](https://www.theverge.com/2022/2/2/22914085/alphacode-ai-coding-program-automatic-deepmind-codeforce), 
 [doublesvsoop](https://sourceforge.net/projects/doublesvsoop), [gpt-3](https://openai.com/blog/gpt-3-edit-insert/) -><BR/>
 **AI** [Design](https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented-dp-0201633612/dp/0201633612/ref=mt_other?_encoding=UTF8&me=&qid=), [Design](https://github.com/VanHakobyan/DesignPatterns) -><BR/>
