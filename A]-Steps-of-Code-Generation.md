@@ -10,7 +10,7 @@ Somewhere along the timeline, we might be dealing with with generation on: <br/>
 **AI** [Architecture](https://www.amazon.com/Solutions-Architects-Handbook-Kick-start-architecture/dp/1838645640/ref=sr_1_7_sspa?dchild=1&keywords=computer+system+architecture&qid=1635114582&sr=8-7-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFCUlZHU1o1WUFIQVAmZW5jcnlwdGVkSWQ9QTA4Njc5MjAyTUdXVktISVE1UDdJJmVuY3J5cHRlZEFkSWQ9QTA4NTg1NjgxQ0o1NEYwOUxVWkE5JndpZGdldE5hbWU9c3BfbXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==), [Architecture](https://github.com/chanakaudaya/solution-architecture-patterns) -><BR/>
 **AI** [Application](https://github.com/leizhilong/oam-spec-pages) -><BR/>
 **AI** [Environment](https://github.com/rick4470/IEEE-SRS-Tempate) -><BR/>
-**AI** [Specifications](http://www.wiscorp.com/metabase_demo.html) -><BR/>
+**AI SPECIFICATIONS** [metabase](http://www.wiscorp.com/metabase_demo.html) -><BR/>
 **AI** [Business: World Wide](https://classification.codes/classifications/industry/), [Business: US](https://www.census.gov/naics/), [Business: US-IRS](https://www.irs.gov/statistics/soi-tax-stats-corporation-data-by-sector-or-industry), [Business: UK](https://www.siccode.co.uk/) <br/>
 all defined by simple user requirements. 
 
