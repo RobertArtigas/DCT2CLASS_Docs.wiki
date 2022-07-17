@@ -28,6 +28,6 @@ _-Jedvaita: The Way the World Unfolds_ -->
 One does not become enlightened by imagining figures <br/>
 of light, but by making the darkness conscious...<br/>
 Who looks **outside**, dreams; who looks **inside**, awakes.<br/>
-_-Carl Jung_
+_- Carl Jung_
 
 ##
