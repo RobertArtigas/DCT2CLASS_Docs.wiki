@@ -55,6 +55,13 @@ These resources also point to how to **replicate** the Clarion **code generation
 * Others
   * [same]
 
+###
+
+[Code](https://github.com/RobertArtigas/DCT2CLASS_Docs)
+[Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
 ##
 ###
 
@@ -67,9 +74,3 @@ _Robert A. Heinlein_
 -->
 
 ##
-###
-
-[Code](https://github.com/RobertArtigas/DCT2CLASS_Docs)
-[Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
