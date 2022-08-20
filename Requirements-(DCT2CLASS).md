@@ -31,19 +31,19 @@ _― Roger Zelazny, quote from Creatures of Light and Darkness_
 
 
 
-### POINT OF NO RETURN
+* POINT OF NO RETURN
 
 Time, space, energy, and matter are all relative, so you can cross those off your list of possibly true things. Emotions are also relative. I understand that your feelings are valid because you feel them, but that doesn't make them true, just another form of appearance. The same goes for all your beliefs, opinions and memories. What does that leave? Not much, but not nothing. <BR/>
 _Jed McKenna_
  
 
-### TRUTH VS REALITY
+* TRUTH VS REALITY
 
 One thing you can know for sure is that the universe is a false construct. The universe is dualistic, duality is untrue, and untruth does not exist; that’s what nonduality means and reality is the universe it destroys. And yet, there it is, right? I mean, is it just me, or does everyone see it? <BR/>
 _Jed McKenna_
  
 
-### TEACHINGS VS THINKING
+* TEACHINGS VS THINKING
 
 A teaching is like a thousand-piece puzzle. It’s fun and rewarding and pleasantly time-killing, but nonduality doesn’t need a thousand pieces, it just needs one. The real work is getting rid of the nine hundred ninety-nine wrong pieces until only the right one is left. <BR/>
 _Jed McKenna_
