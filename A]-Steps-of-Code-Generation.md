@@ -58,9 +58,10 @@ These resources also point to how to **replicate** the Clarion **code generation
 ##
 ###
 
-## Interesting Approaches to Code Generation
+# Interesting Approaches to Code Generation
 
-[Code Stencil](https://codestencil.com/) - [Start here](https://help.codestencil.com/) 
+
+[**Code Stencil**](https://codestencil.com/) - [Start here](https://help.codestencil.com/) 
 
 ##
 ###
