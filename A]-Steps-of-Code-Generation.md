@@ -42,6 +42,7 @@ These resources also point to how to **replicate** the Clarion **code generation
   * Template structure and runtime, language template family, language embeditor map order
 * Others
   * [same]
+  * [Python](https://www.python.org/about/success/cog/)
 
 ## 4) Handcraft Code
 * Clarion Language
