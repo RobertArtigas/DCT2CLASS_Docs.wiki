@@ -64,6 +64,8 @@ These resources also point to how to **replicate** the Clarion **code generation
 * [**CodeStencil Website**](https://codestencil.com/) - [Start here](https://help.codestencil.com/) 
 * [**Transformers in Machine Learning**](https://www.geeksforgeeks.org/getting-started-with-transformers/)
 
+# AI Approaches to Code Generation
+
 * [AI Python Code Generator](https://galaxy.ai/ai-python-code-generator) $49.00 USD Per Month
 * [**AI-Powered Free Python Code Generator**](https://syntha.ai/code-generators/python)
 * [**AI Online Python Code Generator**](https://www.codeconvert.ai/python-code-generator) Other Languages, Many Code Converters
