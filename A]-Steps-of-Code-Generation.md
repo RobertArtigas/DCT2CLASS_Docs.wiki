@@ -65,9 +65,10 @@ These resources also point to how to **replicate** the Clarion **code generation
 * [**Transformers in Machine Learning**](https://www.geeksforgeeks.org/getting-started-with-transformers/)
 * [AI Python Code Generator](https://galaxy.ai/ai-python-code-generator) $49.00 USD Per Month
 * [**AI-Powered Free Python Code Generator**](https://syntha.ai/code-generators/python)
-* [**Online Python Code Generator**](https://www.codeconvert.ai/python-code-generator) Other Languages, Many Code Converters
-* [**Python Code Generator**](https://codingfleet.com/code-generator/python/) Choose your generation model
-
+* [**AI Online Python Code Generator**](https://www.codeconvert.ai/python-code-generator) Other Languages, Many Code Converters
+* [**AI Python Code Generator**](https://codingfleet.com/code-generator/python/) Choose your AI generation model
+* [**AI Free Python Code Generator**](https://www.mymap.ai/python-code-generator)
+* [**AI Free Python Generator **](https://www.yeschat.ai/features/python-generator)
 
 ##
 ###
