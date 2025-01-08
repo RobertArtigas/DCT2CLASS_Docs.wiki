@@ -68,7 +68,7 @@ These resources also point to how to **replicate** the Clarion **code generation
 * [**AI Online Python Code Generator**](https://www.codeconvert.ai/python-code-generator) Other Languages, Many Code Converters
 * [**AI Python Code Generator**](https://codingfleet.com/code-generator/python/) Choose your AI generation model
 * [**AI Free Python Code Generator**](https://www.mymap.ai/python-code-generator)
-* [**AI Free Python Generator **](https://www.yeschat.ai/features/python-generator)
+* [**AI Free Python Generator**](https://www.yeschat.ai/features/python-generator)
 
 ##
 ###
