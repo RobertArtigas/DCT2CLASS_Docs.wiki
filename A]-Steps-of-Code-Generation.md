@@ -4,6 +4,8 @@ We are now in 2021+ dealing with satisfying demand for software that is ever-inc
 
 We seem to be in 2023+ just after [gpt3](https://openai.com/blog/gpt-3-edit-insert/) in the middle of an AI growth cycle. Lots of AI buzzwords and hype that seem vaguely familiar to the previous AI growth cycles. The techniques of word matching token machines seem to be in a linear path to the pervious cycle and the generalization has produced a substantial number of tools, vendors, and investment in the space that are useful. There are also some not so useful side effects of the technology. AI hallucinations, self-preservation behavior, and for certain uses of the technology, psychological ill effects due to the lack of guardrails for the user. The AI tools make certain thinking tasks easier, so the user might not have to think through some problems. So the quality of certain output results can go down, and the user might not develop the skill necessary for higher quality work. 
 
+We are towards the end of 2025 ...
+
 Somewhere along the timeline, we might be dealing with the hierarchy of generation on: <br/>
 **AI CODE** [sourceai](https://sourceai.dev/), [copilot](https://copilot.github.com/), 
 [deepmind](https://www.theverge.com/2022/2/2/22914085/alphacode-ai-coding-program-automatic-deepmind-codeforce), 
