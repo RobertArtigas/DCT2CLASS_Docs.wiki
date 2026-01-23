@@ -1,3 +1,5 @@
+## Historical Perspective
+
 The Clarion language seems to be the longest lasting round trip code generation platform that currently exists. And while there were some attempts to create drawing code generators and other similar items in the past (1980+), the market did not seem to support the attempts. Might have been too early in computer history for the idea of code generation to flourish.
 
 We are now in 2021+ dealing with satisfying demand for software that is ever-increasing. Code generation, artificial intelligence, and other techniques used to increase code delivery per unit of time are being seriously looked at to improve application creation productivity. The _words to code_ successes recently achieved by [SourceAI](https://sourceai.dev/) shows that we seem to be moving in that direction. 
@@ -7,6 +9,8 @@ We seem to be in 2023+ just after [gpt3](https://openai.com/blog/gpt-3-edit-inse
 We are towards the end of 2025. [Kimi2](https://kimik2.com/) just arrived. Definition: LLM=Large Language Model. The advances on AI since the "Perceptron" publishing by MIT (about 40+ years), have been mostly on the "language" side. Parsing of sentence into grammar trees, translation, and LLMs. A small bit on the "thinking" brain part with probability decision "rule" based trees. But that seems to be still a largely manual process involving subject-matter experts. 
 
 Since LLMs are trained to predict the most statically likely next word, they excel at producing plausible language, but not at understanding causality, physical constraints, or real-world consequences. This is why hallucinations are not a bug to be patched away, but a model design structural limitation. So human involvement still seems to be needed. 
+
+## Path - Low Level to High Level
 
 Somewhere along the timeline, we might be dealing with the hierarchy of generation on: <br/>
 **AI CODE** [sourceai](https://sourceai.dev/), [copilot](https://copilot.github.com/), 
