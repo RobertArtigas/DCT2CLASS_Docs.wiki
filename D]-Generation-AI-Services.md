@@ -4,7 +4,7 @@ Code Generation Principles Mapped to AI‑Assisted Service Generation
 
 This document adapts the **Non‑Negotiable Principles for Code Generation (with Anti‑Patterns)** specifically for **AI‑assisted service generation** (LLMs, copilots, autonomous agents, prompt‑driven generators).
 
-AI dramatically lowers the cost of producing code — which means it also **lowers the cost of producing mistakes**.  
+AI dramatically lowers the cost of producing code, which means it also **lowers the cost of producing mistakes**.  
 Without discipline, AI turns architectural debt into a force multiplier.
 
 ---
