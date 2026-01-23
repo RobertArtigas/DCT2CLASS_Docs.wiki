@@ -201,3 +201,14 @@ Used correctly, code generation:
 > **Microservices reward boring generation and punish clever generation.**
 
 The safest generator is the one teams trust enough to run every day.
+
+##
+###
+
+[Code](https://github.com/RobertArtigas/DCT2CLASS_Docs)
+[Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+###
