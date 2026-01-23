@@ -200,7 +200,7 @@ Without governance, AI:
 
 ## Closing Insight
 
-> **AI does not remove responsibility — it concentrates it even more than generators.**
+> **AI does not remove responsibility, it concentrates it even more than generators.**
 
 The discipline you apply determines whether AI multiplies insight or error.
 
