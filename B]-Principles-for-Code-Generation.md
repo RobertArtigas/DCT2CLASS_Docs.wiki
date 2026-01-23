@@ -174,7 +174,7 @@ Used poorly, it:
 
 ## Closing Insight
 
-> **Code generation does not remove responsibility — it concentrates it.**
+> **Code generation does not remove responsibility, it concentrates it.**
 
 These principles exist to ensure that concentration works in your favor.
 
