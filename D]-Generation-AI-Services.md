@@ -204,3 +204,13 @@ Without governance, AI:
 
 The discipline you apply determines whether AI multiplies insight or error.
 
+##
+###
+
+[Code](https://github.com/RobertArtigas/DCT2CLASS_Docs)
+[Wiki](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+###
