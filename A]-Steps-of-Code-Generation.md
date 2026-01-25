@@ -12,6 +12,8 @@ We are towards the end of 2025. [Kimi2](https://kimik2.com/) just arrived. Defin
 
 Since LLMs are trained to predict the most statically likely next word, they excel at producing plausible language, but not at understanding causality, physical constraints, or real-world consequences. This is why hallucinations are not a bug to be patched away, but a model design structural limitation. So human involvement still seems to be needed. 
 
+---
+
 ## Path - Low Level to High Level
 
 Somewhere along the timeline, we might be dealing with the hierarchy of generation on: <br/>
@@ -30,6 +32,8 @@ So here are some thoughts about Clarion and how it compares to the current code 
 
 These resources also point to how to **replicate** the Clarion **code generation** environment to other languages.
 <BR/>
+
+---
 
 ##
 <!-- # A Structured Workflow for Generated + Handcrafted Software Systems -->
@@ -164,6 +168,8 @@ This workflow ensures that:
 > **The generator accelerates development.  
 The architecture preserves control.**
 
+---
+
 ##
 ###
 
@@ -180,6 +186,8 @@ The architecture preserves control.**
 * [**AI Python Code Generator**](https://codingfleet.com/code-generator/python/) Choose your AI generation model
 * [**AI Free Python Code Generator**](https://www.mymap.ai/python-code-generator)
 * [**AI Free Python Generator**](https://www.yeschat.ai/features/python-generator)
+
+---
 
 ##
 ###
