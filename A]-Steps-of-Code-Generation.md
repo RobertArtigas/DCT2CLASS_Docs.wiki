@@ -32,41 +32,137 @@ These resources also point to how to **replicate** the Clarion **code generation
 <BR/>
 
 ##
+<!-- # A Structured Workflow for Generated + Handcrafted Software Systems -->
 
-## 1) Design Architecture
-* Clarion language
-  * Classes, Frame, Browse, Form, Source.
-* Others
-  * [same]
-  * Application patterns (industries), architecture patterns (structure), design patterns, code patterns
+This document defines a **disciplined, repeatable workflow** for building high‑quality software using **architecture, metadata, code generation, and handcrafted code**.
 
-## 2) Collect Metadata
-* Clarion language
-  * Dictionary, template families (Clarion, ABC)
-  * Import dictionary from SQL backend
-* Others
-  * [same] 
-  * Import dictionary from SQL backend (Catalog: ANSI 92-standard metadata)
-  * multiple dictionaries, dictionary connections
+Clarion is used as a concrete example, with clear parallels to other languages and platforms.
 
-## 3) Build and Run Templates
-* Clarion Language
-  * Template structure and runtime, language template family, language embeditor map order
-* Others
-  * [same]
-  * [Python](https://www.python.org/about/success/cog/)
+---
 
-## 4) Handcraft Code
-* Clarion Language
-  * Classes (parent) embeds, named program location embeds
-* Others
-  * [same]
+## 1) Design the Architecture
+
+**Purpose:** Define *what* you are building and *how it is structured* before any code is generated.
+
+### Clarion
+- Language and runtime selection
+- Core constructs:
+  - Classes
+  - Frames
+  - Browses
+  - Forms
+  - Source modules
+- Application structure and layering
+
+### Other Platforms
+- Equivalent core constructs (services, modules, components, UI layers)
+- Framework and runtime selection
+
+### Cross-Cutting Design Decisions
+- Application patterns (industry- or domain-specific)
+- Architectural patterns (layered, modular, event-driven, microservices)
+- Design patterns (structural and behavioral)
+- Code patterns and conventions
+
+**Outcome:** A clear architectural blueprint that constrains and guides generation.
+
+---
+
+## 2) Collect and Manage Metadata
+
+**Purpose:** Establish metadata as the **source of truth**, independent of code generation.
+
+### Clarion
+- Dictionary as the primary metadata store
+- Template families:
+  - Clarion
+  - ABC
+- Import dictionary definitions from SQL backends
+
+### Other Platforms
+- Equivalent schema or model definitions
+- API contracts, schemas, or DSLs
+
+### Advanced Metadata Practices
+- Import from SQL backends using **ANSI‑92 standard catalog metadata**
+- Support multiple dictionaries
+- Manage dictionary connections and relationships
+- Version and validate metadata independently
+
+**Outcome:** Durable, evolvable metadata that can drive generation, testing, and integration.
+
+---
+
+## 3) Build and Run Templates (Code Generation)
+
+**Purpose:** Transform metadata and architecture into consistent, reproducible code.
+
+### Clarion
+- Template structure and runtime
+- Language template families
+- Template inheritance and override mechanisms
+- Embed point ordering and execution model
+
+### Other Platforms
+- Equivalent template or generator frameworks
+- Language-specific generation pipelines
+
+### Example
+- Python-based generators
+- Scripted or pipeline-driven generation
+
+**Outcome:** Deterministic, repeatable generation that reflects current metadata and architecture.
+
+---
+
+## 4) Handcraft and Extend Code
+
+**Purpose:** Add **human intent and business logic** without breaking regeneration.
+
+### Clarion
+- Parent classes and controlled inheritance
+- Named embed points at defined program locations
+- Explicit extension points protected from regeneration
+
+### Other Platforms
+- Extension via partial classes, hooks, adapters, or ports
+- Clear separation between generated and handwritten code
+
+**Outcome:** Human-written logic is isolated, protected, and respected.
+
+---
 
 ## 5) Test and Integrate
-* Clarion Language
-  * Dictionary, classes, templates, embeds
-* Others
-  * [same]
+
+**Purpose:** Validate correctness, quality, and system integration.
+
+### Clarion
+- Test at all levels:
+  - Dictionary integrity
+  - Class behavior
+  - Template output
+  - Embedded logic
+- Application integration testing
+
+### Other Platforms
+- Unit, integration, and system testing
+- Validation of generated and handcrafted components together
+
+**Outcome:** A production-quality application that is testable, maintainable, and regenerable.
+
+---
+
+## Summary
+
+This workflow ensures that:
+- Architecture drives generation — not the other way around
+- Metadata is a stable, independent foundation
+- Code generation is deterministic and replaceable
+- Handcrafted code remains safe and intentional
+- Testing validates the whole system, not just the output
+
+> **The generator accelerates development.  
+The architecture preserves control.**
 
 ##
 ###
