@@ -1,4 +1,4 @@
-## Historical Perspective
+# Historical Perspective
 
 The Clarion language seems to be the longest lasting round trip code generation platform that currently exists. And while there were some attempts to create drawing code generators and other similar items in the past (1980+), the market did not seem to support the attempts. Might have been too early in computer history for the idea of code generation to flourish.
 
@@ -14,7 +14,7 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 
 ---
 
-## Path - Low Level to High Level
+# Path - Low Level to High Level
 
 Somewhere along the timeline, we might be dealing with the hierarchy of generation on: <br/>
 **AI CODE** [sourceai](https://sourceai.dev/), [copilot](https://copilot.github.com/), 
@@ -35,7 +35,8 @@ These resources also point to how to **replicate** the Clarion **code generation
 
 ---
 
-##
+## Generation Steps
+
 <!-- # A Structured Workflow for Generated + Handcrafted Software Systems -->
 
 This document defines a **disciplined, repeatable workflow** for building high‑quality software using **architecture, metadata, code generation, and handcrafted code**.
@@ -171,6 +172,7 @@ The architecture preserves control.**
 ---
 
 ##
+
 ###
 
 # Interesting Approaches to Code Generation
