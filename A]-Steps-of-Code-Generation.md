@@ -35,9 +35,7 @@ These resources also point to how to **replicate** the Clarion **code generation
 
 ---
 
-## Generation Steps
-
-<!-- # A Structured Workflow for Generated + Handcrafted Software Systems -->
+# A Structured Workflow for Generated + Handcrafted Software Systems
 
 This document defines a **disciplined, repeatable workflow** for building high‑quality software using **architecture, metadata, code generation, and handcrafted code**.
 
