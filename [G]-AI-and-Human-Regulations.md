@@ -14,7 +14,7 @@ It shows how the same workflow:
 
 ## Core Regulatory Principle
 
-> **In regulated environments, accountability must always be attributable to humans and institutions — never to AI systems.**
+> **In regulated environments, accountability must always be attributable to humans and institutions, never to AI systems.**
 
 AI may assist, but it may not:
 - make binding decisions,
