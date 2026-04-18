@@ -125,4 +125,12 @@ AI systems now build **top-down from intent**, not bottom-up from code.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
-###
+
+Where am I inconsistently executing on the right things? <br/>
+**- Shanyn Stewart** <br/>
+
+##
+
+Success can be dangerous. It has a tendency to shut our eyes to opportunity and cover our ears to the ideas of others. <br/>
+**- Simon Sinek** <br/>
+
