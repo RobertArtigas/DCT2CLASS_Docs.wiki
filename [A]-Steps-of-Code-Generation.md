@@ -24,13 +24,10 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 
 ### Jail Break the AI
 
-* [Jail Break 01](https://www.youtube.com/watch?v=SbEqMkxEzvA)
-* [Jail Break 02](https://www.youtube.com/watch?v=LF4o4Z01Q0I)
-* [Jail Break 03](https://www.youtube.com/watch?v=byQmJ9x0RWA)
-* [Jail Break 04](https://www.youtube.com/watch?v=G34onVI-gt8) 
-* [Jail Break 05](https://www.youtube.com/watch?v=pKRrvkiFGYQ) 
-* [Jail Break 06](https://www.youtube.com/watch?v=woTy4dTiT20) 
-* [Jail Break 07](https://www.youtube.com/watch?v=wNMoEXr12rY)
+| Episode | Episode | Episode | Episode | Episode | Episode |
+|:---|:---|:---|:---|:---|:---|
+| [Jail Break 01](https://www.youtube.com/watch?v=SbEqMkxEzvA) | [Jail Break 02](https://www.youtube.com/watch?v=LF4o4Z01Q0I) | [Jail Break 03](https://www.youtube.com/watch?v=byQmJ9x0RWA) | [Jail Break 04](https://www.youtube.com/watch?v=G34onVI-gt8) | [Jail Break 05](https://www.youtube.com/watch?v=pKRrvkiFGYQ) | [Jail Break 06](https://www.youtube.com/watch?v=woTy4dTiT20) |
+ * [Jail Break 07](https://www.youtube.com/watch?v=wNMoEXr12rY)
 ---
 
 # Path - Low Level to High Level
