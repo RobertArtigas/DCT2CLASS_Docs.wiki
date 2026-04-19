@@ -16,16 +16,20 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 
 ## The Good, the Bad, and the Ugly
 
-### Dangers
+### Warning
 
-* [Dangers 01](https://www.youtube.com/watch?v=FGDM92QYa60)
-* [Dangers 02](https://www.youtube.com/watch?v=tjFHRVr7aNE)
-* [Dangers 03](https://www.youtube.com/watch?v=RtRENsdNrtg)
-
+* [Warning 01](https://www.youtube.com/watch?v=FGDM92QYa60)
+* [Warning 02](https://www.youtube.com/watch?v=tjFHRVr7aNE)
+* [Warning 03](https://www.youtube.com/watch?v=RtRENsdNrtg) **25 Examples**
 
 ### Jail Break the AI
 
-
+* [Jail Break 01](https://www.youtube.com/watch?v=SbEqMkxEzvA)
+* [Jail Break 02](https://www.youtube.com/watch?v=LF4o4Z01Q0I)
+* [Jail Break 03](https://www.youtube.com/watch?v=byQmJ9x0RWA)
+* [Jail Break 04](https://www.youtube.com/watch?v=G34onVI-gt8) 
+* [Jail Break 05](https://www.youtube.com/watch?v=pKRrvkiFGYQ) 
+* [Jail Break 06](https://www.youtube.com/watch?v=woTy4dTiT20) 
 
 # Path - Low Level to High Level
 
