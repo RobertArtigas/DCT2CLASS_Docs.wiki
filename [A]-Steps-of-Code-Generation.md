@@ -18,10 +18,9 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 
 ### Warning
 
-* [Warning 01](https://www.youtube.com/watch?v=FGDM92QYa60)
-* [Warning 02](https://www.youtube.com/watch?v=tjFHRVr7aNE)
-* [Warning 03](https://www.youtube.com/watch?v=RtRENsdNrtg) **25 Examples**
-* [Warning 99](https://www.youtube.com/watch?v=Nl7-bRFSZBs)
+| Warning | Warning | Warning | Warning |
+|:---|:---|:---|:---|
+|[Warning 01](https://www.youtube.com/watch?v=FGDM92QYa60) | [Warning 02](https://www.youtube.com/watch?v=tjFHRVr7aNE) | [Warning 03](https://www.youtube.com/watch?v=RtRENsdNrtg) **25 Examples** |[Warning 99](https://www.youtube.com/watch?v=Nl7-bRFSZBs)
 
 ### Jail Break the AI
 
@@ -31,7 +30,7 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 * [Jail Break 04](https://www.youtube.com/watch?v=G34onVI-gt8) 
 * [Jail Break 05](https://www.youtube.com/watch?v=pKRrvkiFGYQ) 
 * [Jail Break 06](https://www.youtube.com/watch?v=woTy4dTiT20) 
-
+* [Jail Break 07](https://www.youtube.com/watch?v=wNMoEXr12rY)
 ---
 
 # Path - Low Level to High Level
