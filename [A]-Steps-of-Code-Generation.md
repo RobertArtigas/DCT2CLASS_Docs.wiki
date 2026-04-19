@@ -31,6 +31,8 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 * [Jail Break 05](https://www.youtube.com/watch?v=pKRrvkiFGYQ) 
 * [Jail Break 06](https://www.youtube.com/watch?v=woTy4dTiT20) 
 
+---
+
 # Path - Low Level to High Level
 
 Somewhere along the timeline, we might be dealing with the hierarchy of generation on: <br/>
