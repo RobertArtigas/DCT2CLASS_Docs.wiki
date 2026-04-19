@@ -16,14 +16,14 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 
 ## The Good, the Bad, the Ugly
 
-### Warning
+### Warning Will Robinson
 
 | Warning | Warning | Warning | Warning | Warning | Warning | Warning |
 |:---|:---|:---|:---|:---|:---|:---|
 |[Warning 01](https://www.youtube.com/watch?v=FGDM92QYa60) | [Warning 02](https://www.youtube.com/watch?v=tjFHRVr7aNE) | [Warning 03](https://www.youtube.com/watch?v=RtRENsdNrtg) | [Warning 04](https://www.youtube.com/watch?v=Nl7-bRFSZBs) | | | |
 | | | | | | | |
 
-### Jail Break the AI
+### Jail Break the AI (Inside AI)
 
 | Episode | Episode | Episode | Episode | Episode | Episode | Episode |
 |:---|:---|:---|:---|:---|:---|:---|
