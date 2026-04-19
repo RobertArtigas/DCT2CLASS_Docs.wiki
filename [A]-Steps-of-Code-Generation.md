@@ -14,6 +14,19 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 
 ---
 
+## The Good, the Bad, and the Ugly
+
+### Dangers
+
+[Dangers 01](https://www.youtube.com/watch?v=FGDM92QYa60)
+https://www.youtube.com/watch?v=tjFHRVr7aNE
+https://www.youtube.com/watch?v=RtRENsdNrtg
+
+
+### Jail Break the AI
+
+
+
 # Path - Low Level to High Level
 
 Somewhere along the timeline, we might be dealing with the hierarchy of generation on: <br/>
