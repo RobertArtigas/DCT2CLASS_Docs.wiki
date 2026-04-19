@@ -14,7 +14,7 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 
 ---
 
-## The Good, the Bad, and the Ugly
+## The Good, the Bad, the Ugly
 
 ### Warning
 
