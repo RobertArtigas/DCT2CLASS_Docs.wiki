@@ -21,6 +21,7 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 | Warning | Warning | Warning | Warning | Warning | Warning | Warning |
 |:---|:---|:---|:---|:---|:---|:---|
 |[Warning 01](https://www.youtube.com/watch?v=FGDM92QYa60) | [Warning 02](https://www.youtube.com/watch?v=tjFHRVr7aNE) | [Warning 03](https://www.youtube.com/watch?v=RtRENsdNrtg) | [Warning 04](https://www.youtube.com/watch?v=Nl7-bRFSZBs) | | | |
+| | | | | | | |
 
 ### Jail Break the AI
 
