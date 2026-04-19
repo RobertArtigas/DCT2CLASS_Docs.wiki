@@ -18,9 +18,9 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 
 ### Dangers
 
-[Dangers 01](https://www.youtube.com/watch?v=FGDM92QYa60)
-https://www.youtube.com/watch?v=tjFHRVr7aNE
-https://www.youtube.com/watch?v=RtRENsdNrtg
+* [Dangers 01](https://www.youtube.com/watch?v=FGDM92QYa60)
+* [Dangers 02](https://www.youtube.com/watch?v=tjFHRVr7aNE)
+* [Dangers 03](https://www.youtube.com/watch?v=RtRENsdNrtg)
 
 
 ### Jail Break the AI
