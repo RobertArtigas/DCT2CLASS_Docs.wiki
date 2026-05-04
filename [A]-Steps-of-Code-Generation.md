@@ -218,13 +218,17 @@ The architecture preserves control.**
 
 ##
 ###
+They judge me before they know me. Thats why I'm better off alone. <br/>
+**- Shrek** <br/>
+
+##
 
 **Everything we think is real is an illusion.** There is no such thing as time or space, energy or matter. There is no universe and there is no you. That’s what nonduality means. This isn’t high philosophy, it’s the end of philosophy. You can’t prove anything because there is no such thing as objective knowledge. That’s an actual fact, the kind that science can’t afford to acknowledge, but you can.<br/>
 _-Jedvaita: The Way the World Unfolds_
 
 <!--
-Darling, a true lady takes off her dignity with her clothes and does her whorish best. At other times, you can be as modest and dignified as your persona requires.<BR/>
-_Robert A. Heinlein_
+Darling, a true lady takes off her dignity with her clothes and does her whorish best. At other times, you can be as modest and dignified as your persona requires. <BR/>
+**_Robert A. Heinlein_**
 -->
 
 ##
