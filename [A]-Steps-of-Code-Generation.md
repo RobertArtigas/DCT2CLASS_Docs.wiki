@@ -4,13 +4,13 @@ The Clarion language seems to be the longest lasting round trip code generation 
 
 We are now in 2021+ dealing with satisfying demand for software that is ever-increasing. Code generation, artificial intelligence, and other techniques used to increase code delivery per unit of time are being seriously looked at to improve application creation productivity. The _words to code_ successes recently achieved by [SourceAI](https://sourceai.dev/) shows that we seem to be moving in that direction. 
 
-We seem to be in 2023+ just after [gpt3](https://openai.com/blog/gpt-3-edit-insert/) in the middle of an AI growth cycle. Lots of AI buzzwords and hype that seem vaguely familiar to the previous AI growth cycles. The techniques of word matching token machines seem to be in a linear path to the pervious cycle and the generalization has produced a substantial number of tools, vendors, and investment in the space that seem useful. 
+We seem to be in 2023+ just after [gpt3](https://openai.com/blog/gpt-3-edit-insert/) in the middle of an AI growth cycle. Lots of AI buzzwords and hype that seem vaguely familiar to the previous AI growth cycles. The techniques of word-matching token machines seem to be in a linear path to the previous cycle, and the generalization has produced a substantial number of tools, vendors, and investments in the space that seem useful. 
 
-There are also some not so useful side effects of the technology. AI hallucinations, self-preservation behavior, and for certain uses of the technology, psychological ill effects due to the lack of guardrails for the user. The AI tools make certain thinking tasks easier, so the user might not have to think through some problems. So the quality of certain output results can go down, and the user might not develop the skill necessary for higher quality work. 
+There are also some not-so-useful side effects of the technology. AI hallucinations, self-preservation behavior, and, in certain uses of the technology, psychological ill effects due to the lack of guardrails for the user. The AI tools make certain thinking tasks easier, so the user might not have to think through some problems. So the quality of certain output results can go down, and the user might not develop the skill necessary for higher quality work. 
 
-We are towards the end of 2025. [Kimi2](https://kimik2.com/) just arrived. Definition: LLM=Large Language Model. The advances on AI since the "Perceptron" publishing by MIT (about 40+ years), have been mostly on the "language" side. Parsing of sentence into grammar trees, translation, and LLMs. A small bit on the "thinking" brain part with probability decision "rule" based trees. But that seems to be still a largely manual process involving subject-matter experts. 
+We are towards the end of 2025. [Kimi2](https://kimik2.com/) just arrived. Definition: LLM=Large Language Model. The advances on AI since the "Perceptron" publishing by MIT (about 40+ years) have been mostly on the "language" side. Parsing of sentences into grammar trees, translation, and LLMs. A small bit on the "thinking" brain part with probability-decision rule-based trees. But that seems to still be a largely manual process involving subject matter experts. 
 
-Since LLMs are trained to predict the most statically likely next word, they excel at producing plausible language, but not at understanding causality, physical constraints, or real-world consequences. This is why hallucinations are not a bug to be patched away, but a model design structural limitation. So human involvement still seems to be needed. 
+Since LLMs are trained to predict the most statistically likely next word, they excel at producing plausible language but not at understanding causality, physical constraints, or real-world consequences. This is why hallucinations are not a bug to be patched away but a model design structural limitation. So human involvement still seems to be needed. 
 
 ---
 
@@ -20,7 +20,8 @@ Since LLMs are trained to predict the most statically likely next word, they exc
 
 | Warning | Warning | Warning | Warning | Warning | Warning | Warning |
 |:---|:---|:---|:---|:---|:---|:---|
-|[Warning 01](https://www.youtube.com/watch?v=FGDM92QYa60) | [Warning 02](https://www.youtube.com/watch?v=tjFHRVr7aNE) | [Warning 03](https://www.youtube.com/watch?v=RtRENsdNrtg) | [Warning 04](https://www.youtube.com/watch?v=Nl7-bRFSZBs) | [Warning 05](https://www.youtube.com/watch?v=Cn8HBj8QAbk) | [Warning 06](https://www.youtube.com/watch?v=bEzCwrtP5m4) | |
+|[Warning 01](https://www.youtube.com/watch?v=FGDM92QYa60) | [Warning 02](https://www.youtube.com/watch?v=tjFHRVr7aNE) | [Warning 03](https://www.youtube.com/watch?v=RtRENsdNrtg) | [Warning 04](https://www.youtube.com/watch?v=Nl7-bRFSZBs) | [Warning 05](https://www.youtube.com/watch?v=Cn8HBj8QAbk) | [Warning 06](https://www.youtube.com/watch?v=bEzCwrtP5m4) | [Warning 07](https://www.youtube.com/watch?v=P7Y-fynYsgE) |
+| | | | | | | |
 | | | | | | | |
 
 ### Jail Break the AI (Inside AI)
