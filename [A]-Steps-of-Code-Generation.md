@@ -22,11 +22,9 @@ Since LLMs are trained to predict the most statistically likely next word, they 
 |:---|:---|:---|:---|:---|:---|:---|
 |[Warning 01](https://www.youtube.com/watch?v=FGDM92QYa60) | [Warning 02](https://www.youtube.com/watch?v=tjFHRVr7aNE) | [Warning 03](https://www.youtube.com/watch?v=RtRENsdNrtg) | [Warning 04](https://www.youtube.com/watch?v=Nl7-bRFSZBs) | [Warning 05](https://www.youtube.com/watch?v=Cn8HBj8QAbk) | [Warning 06](https://www.youtube.com/watch?v=bEzCwrtP5m4) | [Warning 07](https://www.youtube.com/watch?v=P7Y-fynYsgE) |
 | [Warning 08](https://www.youtube.com/watch?v=x4ZY25OU4Ys) | [Warning 09](https://www.youtube.com/watch?v=lVl9_B-SPY0) | [Warning 10](https://www.youtube.com/watch?v=6rGhvV3rZa4) | [**Warning 11**](https://www.youtube.com/watch?v=rf2KFVcKQdQ) | [Warning 12](https://www.youtube.com/watch?v=zO76VUDirW0) | [Warning 13](https://www.youtube.com/watch?v=FLcrvMfHUJM) | [Warning 14](https://www.youtube.com/watch?v=VsqjBkrziP8) |
-| [**Warning 15**](https://www.youtube.com/watch?v=8bJiaQrz98c) | [Warning 16](https://www.youtube.com/watch?v=RYn8d5hmKgw) | https://www.youtube.com/watch?v=8bJiaQrz98c) | | | | | |
+| [**Warning 15**](https://www.youtube.com/watch?v=8bJiaQrz98c) | [Warning 16](https://www.youtube.com/watch?v=RYn8d5hmKgw) | | | | | | |
 | | | | | | | |
 
-### Jail Break the AI (Inside AI)| | | | |
-| | | | | | | |
 
 ### Jail Break the AI (Inside AI)
 
